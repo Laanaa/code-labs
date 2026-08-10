@@ -1,0 +1,2 @@
+# Mengabaikan semua folder node_modules di subfolder mana pun
+**/node_modules/
